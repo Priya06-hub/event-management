@@ -1,10 +1,10 @@
-# this reposoitory is for event management system
--- it built using djnago and django-restframework also cover some basic topics....
+# this reposoitory is for EVENT MANAGEMENT SYSTEM
+-- it built using django and django-restframework also cover some basic topics....
 
 # tech :
   Python
   Django
-  Djano-restframework
+  Django-restframework
   Sqlite3
 
 # Event:
@@ -13,7 +13,7 @@
 --update
 
 --user can rsvp the event
---usercan review for the event
+--user can review for the event
 
 
 
