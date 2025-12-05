@@ -1,4 +1,4 @@
-# this reposoitory is for event managemnt system
+# this reposoitory is for event management system
 -- it built using djnago and django-restframework also cover some basic topics....
 
 # tech :
